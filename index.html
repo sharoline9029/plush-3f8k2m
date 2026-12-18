@@ -831,5 +831,18 @@ if(window.ResizeObserver)new ResizeObserver(function(){fit()}).observe(L);
 fit();
 })();
 /*FIT-END*/</script>
+<script>/*TOPTAP-START*/
+(function(){var T=document.getElementById('top'),M=document.getElementById('main'),MM=document.getElementById('mmenu');
+if(!T||!M)return;
+T.addEventListener('pointerdown',function(e){
+  var t=e.target;
+  if(t===M||M.contains(t))return;
+  if(t.closest&&t.closest('button,#mmenu,#omodal,#unlock,#msg,#hint,a,input,label'))return;
+  if(MM&&getComputedStyle(MM).display!=='none')return;
+  M.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,pointerType:e.pointerType}));
+  M.classList.add('pop');setTimeout(function(){M.classList.remove('pop')},80);
+});
+})();
+/*TOPTAP-END*/</script>
 </body>
 </html>
