@@ -410,7 +410,7 @@ button.item{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none
 <body>
 <main>
 <div id="top"><div id="hint"></div><button id="bhelp" class="qb" aria-label="遊び方">❓</button><button id="zbtn" aria-label="メニュー">☰</button><button id="bshop" class="qb" aria-label="ショップ">🛒</button><button id="bzuk" class="qb" aria-label="図鑑">📖</button><button id="bach" class="qb" aria-label="実績">🏆</button>
-<div id="mmenu"><button id="mzukan">📖 図鑑</button><button id="mach"></button><button id="mshop"></button><button id="mskin">🎨 見た目変更</button><button id="mstat">📊 プレイ記録</button><button id="mtitle">🏠 タイトルへ戻る</button><button id="mreset">🔄 リセット</button></div>
+<div id="mmenu"><button id="mzukan">📖 図鑑</button><button id="mach"></button><button id="mshop"></button><button id="mskin">🎨 表示動物変更</button><button id="mstat">📊 プレイ記録</button><button id="mtitle">🏠 タイトルへ戻る</button><button id="mreset">🔄 リセット</button></div>
 <span id="rate" style="display:none"></span>
 <div class="field"><div id="bstb"></div><div id="lcol"><div id="eff"></div><b id="coin">0</b><div id="clist"></div></div><div id="fgw"><div id="fgb"></div></div><div id="pw"><button id="main" aria-label="ぬいぐるみをタップ"></button><span id="needle" aria-hidden="true">🪡</span></div></div>
 <div id="unlock"></div><div id="msg"></div><div id="omodal"><div class="zbox"><div class="zhead"><b>おかえりなさい!</b><button id="oclose" aria-label="閉じる">✕</button></div><div id="obody"></div></div></div></div>
@@ -434,7 +434,7 @@ button.item{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none
 <div id="rmodal"><div class="zbox"><div class="zhead"><b>リセットしますか?</b></div><p>コイン、工場のLv、図鑑がすべて消えて、最初からになります。元には戻せません。</p><div class="rbtns"><button id="rno">キャンセル</button><button id="ryes">リセットする</button></div></div></div>
 <div id="amodal"><div class="zbox"><div class="zhead"><b id="atitle">🏆 実績</b><button id="aclose" aria-label="閉じる">✕</button></div><div id="apg"><div id="apb"></div></div><div id="alist"></div></div></div>
 <div id="pmodal"><div class="zbox"><div class="zhead"><b>📊 プレイ記録</b><button id="pclose" aria-label="閉じる">✕</button></div><div id="pbody"></div></div></div>
-<div id="kmodal"><div class="zbox"><div class="zhead"><b>🎨 見た目変更</b><button id="kclose" aria-label="閉じる">✕</button></div><div id="ksub">上のぬいぐるみの動物を選べます</div><div id="kbody"></div></div></div><div id="atoast"></div>
+<div id="kmodal"><div class="zbox"><div class="zhead"><b>🎨 表示動物変更</b><button id="kclose" aria-label="閉じる">✕</button></div><div id="ksub">表示する動物を選べます。タップで増えるコインは変わりません。</div><div id="kbody"></div></div></div><div id="atoast"></div>
 <div id="zmodal"><div class="zbox"><div class="zhead"><b>📖 図鑑</b><button id="zclose" aria-label="閉じる">✕</button></div><div id="ztabs"><button type="button" data-t="n" class="on"></button><button type="button" data-t="r"></button></div><div id="zukan"></div></div></div>
 <script>
 let OPT={vib:true,bgm:70,se:70};try{Object.assign(OPT,JSON.parse(localStorage.getItem("plushOpt")||"{}"));}catch(e){}
